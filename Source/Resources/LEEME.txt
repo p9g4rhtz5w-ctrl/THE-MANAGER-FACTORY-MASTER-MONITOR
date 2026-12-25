@@ -1,0 +1,1 @@
+Recursos (fuentes, iconos). La interfaz se dibuja por completo con juce::Graphics.
